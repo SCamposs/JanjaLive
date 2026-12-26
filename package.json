@@ -28,7 +28,7 @@
     "@janjalive/realtime-protocol": "workspace:*",
     "@janjalive/ui": "workspace:*",
     "@janjalive/webrtc": "workspace:*",
-    "@neondatabase/serverless": "^1.1.0",
+    "@neondatabase/serverless": "^1.2.2",
     "@radix-ui/react-dialog": "^1.3.1",
     "@upstash/redis": "^1.39.0",
     "@vercel/analytics": "^2.0.1",
